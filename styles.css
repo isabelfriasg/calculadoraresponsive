@@ -1,0 +1,70 @@
+/* Responsividad extra para pantallas muy pequeñas */
+@media (max-width: 400px) {
+  #pantalla {
+    height: 45px;                    /* Reducimos un poco la altura en pantallas pequeñas */
+    font-size: 18px;                /* Texto un poco más pequeño */
+  }
+
+  button {
+    height: 45px;                   /* Botones un poco más pequeños */
+    font-size: 16px;               /* Texto más pequeño para que no se vea apretado */
+  }
+}
+
+
+/* Estilos base */
+body {
+  display: flex;                      /* Usamos Flexbox para centrar contenido */
+  justify-content: center;            /* Centra horizontalmente */
+  align-items: center;                /* Centra verticalmente */
+  height: 100vh;                     /* Altura de la pantalla completa */
+  margin: 0;                         /* Quitamos margen default del body */
+  background: #f0f0f0;               /* Color de fondo gris claro */
+  font-family: Arial, sans-serif;    /* Fuente tipográfica */
+}
+
+
+.calculadora {
+  background: #fff;                  /* Fondo blanco para la calculadora */
+  padding: 15px;                    /* Espacio interno alrededor del contenido */
+  border: 1px solid #ccc;           /* Borde gris claro */
+  
+  
+  border-radius: 10px;              /* Bordes redondeados */
+  width: 100%;                     /* Ocupa todo el ancho disponible */
+  max-width: 300px;                /* Máximo ancho para que no se haga muy grande */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidad */
+}
+
+#pantalla {
+  width: 100%;                      /* La pantalla ocupa todo el ancho */
+  height: 50px;                    /* Altura de la pantalla para que sea visible */
+  margin-bottom: 10px;             /* Espacio debajo para separar de botones */
+  font-size: 20px;                 /* Texto grande y legible */
+  text-align: right;               /* Texto alineado a la derecha, como en calculadoras */
+  
+  
+  padding: 5px;                    /* Espacio interno para que el texto no esté pegado */
+  box-sizing: border-box;          /* Incluye padding dentro del width */
+}
+
+
+.botones {
+  display: grid;                               /* Usamos Grid para organizar botones */
+  grid-template-columns: repeat(4, 1fr);      /* 4 columnas iguales */
+  gap: 8px;                                   /* Espacio entre botones */
+}
+
+
+button {
+  height: 50px;                        /* Altura cómoda para tocar */
+  font-size: 18px;                    /* Texto legible */
+  cursor: pointer;                   /* Cambia el cursor para indicar que es clickeable */
+ 
+ 
+  border: none;                      /* Quitamos borde por defecto */
+  background-color: #e0e0e0;         /* Color de fondo gris claro */
+  border-radius: 5px;                /* Bordes ligeramente redondeados */
+  transition: background 0.3s;       /* Transición suave al cambiar fondo */
+}
+
